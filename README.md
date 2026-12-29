@@ -1,5 +1,4 @@
-# coffeshop
-<!DOCTYPE html>
+# kedai piti
 <html>
 <head>
     <title>web piti</title>
@@ -68,6 +67,4 @@ tampil();
     document.getElementById("pesan").innerText = "enjoy the table!";
   };
 </script>
-</body>
-</html>
 
